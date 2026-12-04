@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Placeholder for Salted Caramel Cinnamon Box">
+  <rect width="800" height="1000" fill="#E7D5B8"/>
+  <rect x="48" y="48" width="704" height="820" rx="28" fill="#D9C19A" stroke="#1C140E" stroke-opacity=".16"/>
+  <rect x="92" y="96" width="616" height="724" rx="18" fill="#CDB489"/>
+  
+  <g transform="translate(230 300) rotate(-8)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(400 300) rotate(6)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(570 300) rotate(-3)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(230 490) rotate(10)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(400 490) rotate(-5)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(570 490) rotate(7)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(230 680) rotate(-2)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(400 680) rotate(9)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(570 680) rotate(-11)">
+    <circle r="78" fill="#F0D2A8"/>
+    <path d="M0 0 m-7 0 a7 7 0 1 1 14 0 a15 15 0 1 1 -30 0 a24 24 0 1 1 48 0 a34 34 0 1 1 -68 0 a45 45 0 1 1 90 0 a56 56 0 1 1 -112 0"
+      fill="none" stroke="#A85A32" stroke-width="9" stroke-linecap="round"/>
+    <circle r="8" fill="#7A3E24"/>
+    <path d="M-46 -6 C-16 -36 28 -8 44 18" fill="none" stroke="#D19845" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <rect x="0" y="908" width="800" height="92" fill="#F7F1E6"/>
+  <text x="400" y="962" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="2.5" fill="#1C140E">TODO · PHOTO</text>
+</svg>

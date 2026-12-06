@@ -21,12 +21,15 @@
       (function () {
         var lang = "ar";
         try {
+          localStorage.removeItem("loven-lang");
           var q = new URLSearchParams(location.search).get("lang");
           if (q === "en" || q === "ar") lang = q;
-          else if (localStorage.getItem("loven-lang") === "en") lang = "en";
+          else if (sessionStorage.getItem("loven-lang") === "en") lang = "en";
         } catch (e) {}
-        document.documentElement.lang = lang;
-        document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+        if (lang === "en") {
+          document.documentElement.lang = "en";
+          document.documentElement.dir = "ltr";
+        }
       })();
     </script>
   </head>
@@ -129,7 +132,7 @@
           lang = next;
           document.documentElement.lang = lang;
           document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
-          try { localStorage.setItem("loven-lang", lang); } catch (e) {}
+          try { sessionStorage.setItem("loven-lang", lang); } catch (e) {}
           document.querySelectorAll(".lang-btn").forEach(function (button) {
             button.setAttribute("aria-pressed", button.getAttribute("data-lang") === lang ? "true" : "false");
           });

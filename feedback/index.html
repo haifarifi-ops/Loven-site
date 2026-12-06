@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-57WRKSXR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon-32.png?v=3" sizes="32x32" />
+    <link rel="icon" href="/favicon.ico?v=3" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" sizes="180x180" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#EAD9C3" />
+    <title>شاركنا رأيك · لوفن</title>
+    <style>
+      @font-face{font-family:Futura;src:url(/fonts/futura-medium.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+      @font-face{font-family:Futura;src:url(/fonts/futura-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+      @font-face{font-family:"Noto Sans Arabic";src:url(/fonts/noto-sans-arabic-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+      :root{color:#3a2a22;background:#d9c3a0;font-family:Futura,"Noto Sans Arabic",sans-serif}
+      *{box-sizing:border-box}
+      body{margin:0;min-height:100vh;background:#d9c3a0;color:#3a2a22}
+      a{color:inherit;text-decoration:none}
+      .wrap{width:min(420px,calc(100% - 36px));margin:0 auto;padding:22px 0 40px}
+      .logo{width:80px;height:auto;display:block}
+      h1{margin:22px 0 8px;font-size:28px;font-weight:500;line-height:1.35}
+      .lede{margin:0 0 22px;font-size:15px;line-height:1.6}
+      label,.legend{display:block;margin:0 0 8px;font-size:15px;font-weight:700}
+      .optional{font-weight:500;opacity:.6}
+      fieldset{border:0;margin:0 0 18px;padding:0}
+      .choices{display:flex;gap:10px}
+      .choice,.send{
+        color:#3a2a22;background:transparent;border:1px solid #3a2a22;border-radius:999px;
+        min-height:54px;padding:12px 18px;font:inherit;font-size:16px;font-weight:700;
+        cursor:pointer
+      }
+      .choice{flex:1}
+      .choice[aria-pressed="true"],.send:hover{color:#f6efe4;background:#3a2a22}
+      .stars{display:flex;gap:8px}
+      .star{
+        width:48px;height:48px;border:1px solid #3a2a22;border-radius:999px;background:transparent;
+        color:#3a2a22;font-size:22px;line-height:1;cursor:pointer
+      }
+      .star[aria-pressed="true"]{color:#f6efe4;background:#3a2a22}
+      input,textarea{
+        width:100%;border:1px solid #3a2a22;border-radius:14px;background:#f6efe4;color:#3a2a22;
+        font:inherit;font-size:16px;padding:14px 16px
+      }
+      textarea{min-height:140px;resize:vertical}
+      .field{margin:0 0 18px}
+      .photo{margin:0 0 18px;font-size:15px;line-height:1.6}
+      .photo a{border-bottom:1px solid #3a2a22}
+      .send{width:100%;display:inline-flex;align-items:center;justify-content:center}
+      .error{min-height:1.4em;margin:0 0 10px;color:#7a2e24;font-size:14px;font-weight:700}
+      .thanks{display:none;margin-top:28px;font-size:26px;line-height:1.5}
+      .thanks.show{display:block}
+      form.hidden{display:none}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <a href="/"><img class="logo" src="/brand/wordmark-blue.png" alt="LOVEN" width="1296" height="274" /></a>
+      <h1>شاركنا رأيك</h1>
+      <p class="lede">رأيك يهمنا عشان نخبز لك أحسن.</p>
+      <form id="feedback" novalidate>
+        <fieldset>
+          <legend class="legend">الفرع <span class="optional">اختياري</span></legend>
+          <div class="choices" id="branch">
+            <button type="button" class="choice" data-value="جدة" aria-pressed="false">جدة</button>
+            <button type="button" class="choice" data-value="الرياض" aria-pressed="false">الرياض</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="legend">تقييمك العام <span class="optional">اختياري</span></legend>
+          <div class="stars" id="stars" role="radiogroup" aria-label="تقييمك العام">
+            <button type="button" class="star" data-value="1" aria-pressed="false" aria-label="نجمة واحدة">★</button>
+            <button type="button" class="star" data-value="2" aria-pressed="false" aria-label="نجمتان">★</button>
+            <button type="button" class="star" data-value="3" aria-pressed="false" aria-label="ثلاث نجوم">★</button>
+            <button type="button" class="star" data-value="4" aria-pressed="false" aria-label="أربع نجوم">★</button>
+            <button type="button" class="star" data-value="5" aria-pressed="false" aria-label="خمس نجوم">★</button>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="comment">شاركنا ملاحظتك أو اقتراحك</label>
+          <textarea id="comment" name="comment" required></textarea>
+        </div>
+        <div class="field">
+          <label for="email">البريد الإلكتروني <span class="optional">اختياري</span></label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" />
+        </div>
+        <div class="field">
+          <label for="phone">رقم الجوال <span class="optional">اختياري</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" />
+        </div>
+        <p class="photo"><a href="https://wa.me/966557437666" target="_blank" rel="noopener">عندك صورة؟ أرسلها لنا على الواتساب</a></p>
+        <p class="error" id="error" role="alert"></p>
+        <button class="send" type="submit">إرسال</button>
+      </form>
+      <p class="thanks" id="thanks">شكراً لك! وصلنا رأيك 🤍</p>
+    </main>
+    <script>
+      const ENTRIES = {
+        branch: "entry.1395736377",
+        rating: "entry.301245053",
+        comment: "entry.1614124295",
+        email: "entry.2000096098",
+        phone: "entry.338256889"
+      };
+      const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeytGU47tCxjNXQRGZ82ZzJBOZytuHfwlDAWFUT8NUwig63yQ/formResponse";
+      const form = document.getElementById("feedback");
+      const comment = document.getElementById("comment");
+      const error = document.getElementById("error");
+      let branch = "";
+      let rating = "";
+
+      function selectOne(buttons, value, current) {
+        const next = current === value ? "" : value;
+        buttons.forEach((button) => {
+          const on = button.dataset.value === next;
+          button.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        return next;
+      }
+
+      document.getElementById("branch").addEventListener("click", (event) => {
+        const button = event.target.closest("button");
+        if (!button) return;
+        branch = selectOne([...event.currentTarget.querySelectorAll("button")], button.dataset.value, branch);
+      });
+
+      document.getElementById("stars").addEventListener("click", (event) => {
+        const button = event.target.closest("button");
+        if (!button) return;
+        rating = selectOne([...event.currentTarget.querySelectorAll("button")], button.dataset.value, rating);
+      });
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const note = comment.value.trim();
+        if (!note) {
+          error.textContent = "الرجاء كتابة ملاحظتك أو اقتراحك";
+          comment.focus();
+          return;
+        }
+        error.textContent = "";
+        const body = new FormData();
+        if (branch) body.append(ENTRIES.branch, branch);
+        if (rating) body.append(ENTRIES.rating, rating);
+        body.append(ENTRIES.comment, note);
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        if (email) body.append(ENTRIES.email, email);
+        if (phone) body.append(ENTRIES.phone, phone);
+        try {
+          await fetch(FORM_URL, { method: "POST", mode: "no-cors", body });
+        } catch (err) {
+          error.textContent = "تعذر الإرسال. حاول مرة أخرى.";
+          return;
+        }
+        form.classList.add("hidden");
+        document.getElementById("thanks").classList.add("show");
+      });
+    </script>
+  </body>
+</html>

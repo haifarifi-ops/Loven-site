@@ -29,6 +29,7 @@
       .lede{margin:0 0 22px;font-size:15px;line-height:1.6}
       label,.legend{display:block;margin:0 0 8px;font-size:15px;font-weight:700}
       .optional{font-weight:500;opacity:.6}
+      .req{font-weight:700}
       fieldset{border:0;margin:0 0 18px;padding:0}
       .choices{display:flex;gap:10px}
       .choice,.send{
@@ -43,7 +44,8 @@
         width:48px;height:48px;border:1px solid #3a2a22;border-radius:999px;background:transparent;
         color:#3a2a22;font-size:22px;line-height:1;cursor:pointer
       }
-      .star[aria-pressed="true"]{color:#f6efe4;background:#3a2a22}
+      .star.is-on{color:#f6efe4;background:#0033A0;border-color:#0033A0}
+      .star:focus-visible{outline:2px solid #0033A0;outline-offset:3px}
       input,textarea{
         width:100%;border:1px solid #3a2a22;border-radius:14px;background:#f6efe4;color:#3a2a22;
         font:inherit;font-size:16px;padding:14px 16px
@@ -63,11 +65,11 @@
     <main class="wrap">
       <a href="/"><img class="logo" src="/brand/wordmark-blue.png" alt="LOVEN" width="1296" height="274" /></a>
       <h1>شاركنا رأيك</h1>
-      <p class="lede">رأيك يهمنا عشان نخبز لك أحسن.</p>
+      <p class="lede">شاركنا رأيك لخدمتك بشكل أفضل</p>
       <form id="feedback" novalidate>
         <fieldset>
-          <legend class="legend">الفرع <span class="optional">اختياري</span></legend>
-          <div class="choices" id="branch">
+          <legend class="legend">الفرع <span class="req">(إجباري)</span></legend>
+          <div class="choices" id="branch" role="radiogroup" aria-required="true" aria-label="الفرع">
             <button type="button" class="choice" data-value="جدة" aria-pressed="false">جدة</button>
             <button type="button" class="choice" data-value="الرياض" aria-pressed="false">الرياض</button>
           </div>
@@ -75,11 +77,11 @@
         <fieldset>
           <legend class="legend">تقييمك العام <span class="optional">اختياري</span></legend>
           <div class="stars" id="stars" role="radiogroup" aria-label="تقييمك العام">
-            <button type="button" class="star" data-value="1" aria-pressed="false" aria-label="نجمة واحدة">★</button>
-            <button type="button" class="star" data-value="2" aria-pressed="false" aria-label="نجمتان">★</button>
-            <button type="button" class="star" data-value="3" aria-pressed="false" aria-label="ثلاث نجوم">★</button>
-            <button type="button" class="star" data-value="4" aria-pressed="false" aria-label="أربع نجوم">★</button>
-            <button type="button" class="star" data-value="5" aria-pressed="false" aria-label="خمس نجوم">★</button>
+            <button type="button" class="star" role="radio" data-value="1" aria-checked="false" tabindex="0" aria-label="نجمة واحدة">★</button>
+            <button type="button" class="star" role="radio" data-value="2" aria-checked="false" tabindex="-1" aria-label="نجمتان">★</button>
+            <button type="button" class="star" role="radio" data-value="3" aria-checked="false" tabindex="-1" aria-label="ثلاث نجوم">★</button>
+            <button type="button" class="star" role="radio" data-value="4" aria-checked="false" tabindex="-1" aria-label="أربع نجوم">★</button>
+            <button type="button" class="star" role="radio" data-value="5" aria-checked="false" tabindex="-1" aria-label="خمس نجوم">★</button>
           </div>
         </fieldset>
         <div class="field">
@@ -112,32 +114,89 @@
       const form = document.getElementById("feedback");
       const comment = document.getElementById("comment");
       const error = document.getElementById("error");
+      const stars = document.getElementById("stars");
+      const starButtons = [...stars.querySelectorAll(".star")];
+      const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
       let branch = "";
       let rating = "";
+      let preview = "";
 
-      function selectOne(buttons, value, current) {
-        const next = current === value ? "" : value;
-        buttons.forEach((button) => {
-          const on = button.dataset.value === next;
-          button.setAttribute("aria-pressed", on ? "true" : "false");
+      function paintStars() {
+        const shown = Number(preview || rating || 0);
+        starButtons.forEach((button, index) => {
+          const value = Number(button.dataset.value);
+          button.classList.toggle("is-on", shown > 0 && value <= shown);
+          button.setAttribute("aria-checked", rating === button.dataset.value ? "true" : "false");
+          button.tabIndex = (rating ? rating === button.dataset.value : index === 0) ? 0 : -1;
         });
-        return next;
       }
 
       document.getElementById("branch").addEventListener("click", (event) => {
         const button = event.target.closest("button");
         if (!button) return;
-        branch = selectOne([...event.currentTarget.querySelectorAll("button")], button.dataset.value, branch);
+        branch = button.dataset.value;
+        event.currentTarget.querySelectorAll("button").forEach((item) => {
+          item.setAttribute("aria-pressed", item === button ? "true" : "false");
+        });
       });
 
-      document.getElementById("stars").addEventListener("click", (event) => {
-        const button = event.target.closest("button");
+      stars.addEventListener("click", (event) => {
+        const button = event.target.closest(".star");
         if (!button) return;
-        rating = selectOne([...event.currentTarget.querySelectorAll("button")], button.dataset.value, rating);
+        rating = button.dataset.value;
+        preview = "";
+        paintStars();
+      });
+
+      stars.addEventListener("mouseover", (event) => {
+        if (!canHover) return;
+        const button = event.target.closest(".star");
+        if (!button) return;
+        preview = button.dataset.value;
+        paintStars();
+      });
+
+      stars.addEventListener("mouseleave", () => {
+        preview = "";
+        paintStars();
+      });
+
+      stars.addEventListener("focusin", (event) => {
+        const button = event.target.closest(".star");
+        if (!button) return;
+        preview = button.dataset.value;
+        paintStars();
+      });
+
+      stars.addEventListener("focusout", (event) => {
+        if (stars.contains(event.relatedTarget)) return;
+        preview = "";
+        paintStars();
+      });
+
+      stars.addEventListener("keydown", (event) => {
+        const index = starButtons.indexOf(document.activeElement);
+        if (index < 0) return;
+        let next = null;
+        if (event.key === "ArrowLeft" || event.key === "ArrowDown") next = starButtons[Math.min(starButtons.length - 1, index + 1)];
+        if (event.key === "ArrowRight" || event.key === "ArrowUp") next = starButtons[Math.max(0, index - 1)];
+        if (event.key === "Home") next = starButtons[0];
+        if (event.key === "End") next = starButtons[starButtons.length - 1];
+        if (!next) return;
+        event.preventDefault();
+        rating = next.dataset.value;
+        preview = "";
+        paintStars();
+        next.focus();
       });
 
       form.addEventListener("submit", async (event) => {
         event.preventDefault();
+        if (!branch) {
+          error.textContent = "اختر الفرع";
+          document.querySelector("#branch button").focus();
+          return;
+        }
         const note = comment.value.trim();
         if (!note) {
           error.textContent = "الرجاء كتابة ملاحظتك أو اقتراحك";

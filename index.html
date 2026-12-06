@@ -13,21 +13,207 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" sizes="180x180" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#EAD9C3" />
-    <meta
-      name="description"
-      content="لوفن — Rolling out of the oven, to you. Small-batch mini cinnamon rolls in Jeddah."
-    />
-    <meta property="og:title" content="لوفن · Loven" />
-    <meta property="og:description" content="Rolling out of the oven, to you." />
-    <meta property="og:url" content="https://lovensaudi.com" />
-    <meta property="og:type" content="website" />
-    <link rel="manifest" href="/site.webmanifest?v=3" />
+    <meta name="theme-color" content="#1c120c" />
+    <meta name="description" content="لوفن — Love Oven LOVEN. Small-batch mini cinnamon rolls in Jeddah and Riyadh." />
     <title>لوفن · Loven</title>
-    <script type="module" crossorigin src="/assets/index-wiZdJVEh.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CmAuvFvT.css">
+    <link rel="stylesheet" href="/home.css" />
+    <script>
+      (function () {
+        var lang = "ar";
+        try {
+          var q = new URLSearchParams(location.search).get("lang");
+          if (q === "en" || q === "ar") lang = q;
+          else if (localStorage.getItem("loven-lang") === "en") lang = "en";
+        } catch (e) {}
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+      })();
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div class="photo-bg" aria-hidden="true">
+      <img src="/photos/f-bg.jpg" alt="" width="1200" height="2194" />
+      <div class="photo-overlay"></div>
+    </div>
+    <div class="page">
+      <section class="hero">
+        <header class="site-header" dir="ltr">
+          <div class="nav-wrap">
+            <div class="brand-lockup">
+              <img class="logo-mark" src="/brand/wordmark-white.png" alt="LOVEN" width="1296" height="274" />
+              <div class="lang-switch" role="group" aria-label="اللغة">
+                <button type="button" class="lang-btn" data-lang="ar" aria-pressed="true">AR</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+              </div>
+            </div>
+            <div class="header-links">
+              <a href="https://www.instagram.com/loven.saudi" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://www.tiktok.com/@loven.saudi" target="_blank" rel="noreferrer">TikTok</a>
+              <a href="https://wa.me/966557437666" target="_blank" rel="noreferrer">WhatsApp</a>
+            </div>
+          </div>
+        </header>
+        <div class="hero-inner">
+          <h1 class="headline-loven" dir="ltr" lang="en">Love Oven LOVEN</h1>
+          <div class="hero-hours">
+            <span class="hours-label ar" data-ar="مفتوح يومياً" data-en="Open daily">مفتوح يومياً</span>
+            <span class="hours-time" data-ar="١٠:٠٠ ص – ٢:٣٠ ص" data-en="10:00 AM – 2:30 AM">١٠:٠٠ ص – ٢:٣٠ ص</span>
+          </div>
+          <div class="city-buttons order-group">
+            <button type="button" class="order-badge ar" data-city="jeddah" data-ar="جدة" data-en="Jeddah">جدة</button>
+            <button type="button" class="order-badge ar" data-city="riyadh" data-ar="الرياض" data-en="Riyadh">الرياض</button>
+          </div>
+          <div class="pickup-label">
+            <span class="pickup-word ar" data-ar="استلام من الفرع" data-en="Pickup">استلام من الفرع</span>
+          </div>
+          <div class="city-buttons pickup-group">
+            <a class="order-badge ar primary icon-btn" href="https://wa.me/966557437666?text=%D9%87%D9%84%D8%A7%20%D9%84%D9%88%D9%81%D9%86%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AC%D9%87%D8%B2%20%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85" target="_blank" rel="noopener">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7zM12.04 20.15a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.14.82.84-3.06-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+              <span data-ar="جهز طلبك" data-en="Prepare my order">جهز طلبك</span>
+            </a>
+            <a class="order-badge ar icon-btn" href="https://maps.app.goo.gl/szQkXS7uTYwwsJEX8?g_st=ic" target="_blank" rel="noopener">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span data-ar="موقع فرع الرياض" data-en="Riyadh branch location">موقع فرع الرياض</span>
+            </a>
+            <a class="order-badge link" dir="ltr" href="/feedback/">Feedback - شاركنا رأيك</a>
+          </div>
+        </div>
+        <p class="hero-footnote" dir="ltr">© 2026 Loven</p>
+      </section>
+    </div>
+    <div class="modal-overlay" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+      <div class="modal-panel">
+        <button type="button" class="modal-close" id="order-close" aria-label="إغلاق">×</button>
+        <h2 id="order-title"></h2>
+        <p class="modal-hint" id="order-hint" hidden></p>
+        <div class="modal-links" id="order-links"></div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var copy = {
+          orderTitle: { ar: "اطلب الحين", en: "Order Now" },
+          orderHint: { ar: "اختر تطبيق التوصيل المفضل", en: "Choose your favorite delivery app" },
+          pickup: { ar: "استلام من الفرع", en: "Pickup" },
+          pickupOffer: { ar: "عرض ١٠٪ لفترة محدودة", en: "10% off, limited time" },
+          close: { ar: "إغلاق", en: "Close" },
+          cities: { jeddah: { ar: "جدة", en: "Jeddah" }, riyadh: { ar: "الرياض", en: "Riyadh" } }
+        };
+        var pickupUrl = "https://maps.app.goo.gl/szQkXS7uTYwwsJEX8?g_st=ic";
+        var jeddah = [
+          { ar: "ذا شيفز", en: "The Chefz", href: "https://thechefzco.app.link/10kDfn8XG7b", logo: "/logos/thechefz.png" },
+          { ar: "جاهز", en: "Jahez", href: "https://jahez.go.link/2mHMG", logo: "/logos/jahez.png" },
+          { ar: "هنقرستيشن", en: "HungerStation", href: "https://hungerstation.go.link/?c=SA&s=c&v=101902&so=mls&adj_t=1sdhhuza_1spi9ypp&adj_og_title=%D9%84%D9%88%D9%81%D9%86&adj_og_image=https://images.deliveryhero.io/image/hungerstation/restaurant/logo_ar/536abdc838d01b7af1bb926fa488d1cd.jpeg", logo: "/logos/hungerstation.png" },
+          { ar: "نينجا", en: "Ninja", href: "https://ninja.go.link/restaurants?restaurantId=27789", logo: "/logos/ninja.png" },
+          { ar: "كيتا", en: "Keeta", href: "https://url.mykeeta.com/lhl6co0z", logo: "/logos/keeta.png" }
+        ];
+        var riyadh = [
+          { ar: "ذا شيفز", en: "The Chefz", href: "https://thechefzco.app.link/8mpYCdPtx8b", logo: "/logos/thechefz.png" },
+          { ar: "جاهز", en: "Jahez", href: "https://jahez.go.link/2mHMG", logo: "/logos/jahez.png" },
+          { ar: "هنقرستيشن", en: "HungerStation", href: "https://hungerstation.go.link/?c=SA&s=c&v=101902&so=mls&adj_t=1sdhhuza_1spi9ypp&adj_og_title=%D9%84%D9%88%D9%81%D9%86&adj_og_image=https://images.deliveryhero.io/image/hungerstation/restaurant/logo_ar/536abdc838d01b7af1bb926fa488d1cd.jpeg", logo: "/logos/hungerstation.png" },
+          { ar: "كيتا", en: "Keeta", href: "https://url.mykeeta.com/fpOGXSnz", logo: "/logos/keeta.png" }
+        ];
+        var lang = document.documentElement.lang === "en" ? "en" : "ar";
+        var modal = document.getElementById("order-modal");
+        var title = document.getElementById("order-title");
+        var hint = document.getElementById("order-hint");
+        var links = document.getElementById("order-links");
+        var closeBtn = document.getElementById("order-close");
+        var city = "jeddah";
+
+        function applyLang(next) {
+          lang = next;
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+          try { localStorage.setItem("loven-lang", lang); } catch (e) {}
+          document.querySelectorAll(".lang-btn").forEach(function (button) {
+            button.setAttribute("aria-pressed", button.getAttribute("data-lang") === lang ? "true" : "false");
+          });
+          document.querySelectorAll("[data-ar][data-en]").forEach(function (el) {
+            if (el.classList.contains("headline-loven")) return;
+            el.textContent = el.getAttribute("data-" + lang);
+          });
+          document.querySelectorAll(".order-badge, .hours-label, .pickup-word").forEach(function (el) {
+            if (el.classList.contains("link")) return;
+            el.classList.toggle("ar", lang === "ar");
+          });
+          closeBtn.setAttribute("aria-label", copy.close[lang]);
+          if (modal.classList.contains("open")) renderSheet();
+        }
+
+        function appLink(item) {
+          var a = document.createElement("a");
+          a.href = item.href;
+          a.target = "_blank";
+          a.rel = "noreferrer";
+          if (lang === "ar") a.className = "ar";
+          var img = document.createElement("img");
+          img.src = item.logo;
+          img.alt = "";
+          img.width = 26;
+          img.height = 26;
+          var span = document.createElement("span");
+          span.textContent = item[lang];
+          a.append(img, span);
+          return a;
+        }
+
+        function renderSheet() {
+          var name = copy.cities[city][lang];
+          title.textContent = copy.orderTitle[lang] + " — " + name;
+          title.classList.toggle("ar", lang === "ar");
+          links.replaceChildren();
+          if (city === "riyadh") {
+            hint.hidden = true;
+            var pickup = document.createElement("a");
+            pickup.className = lang === "ar" ? "pickup ar" : "pickup";
+            pickup.href = pickupUrl;
+            pickup.target = "_blank";
+            pickup.rel = "noreferrer";
+            var label = document.createElement("span");
+            label.textContent = copy.pickup[lang];
+            var offer = document.createElement("span");
+            offer.className = "pickup-offer";
+            offer.textContent = copy.pickupOffer[lang];
+            pickup.append(label, offer);
+            links.append(pickup);
+            riyadh.forEach(function (item) { links.append(appLink(item)); });
+          } else {
+            hint.hidden = false;
+            hint.textContent = copy.orderHint[lang];
+            hint.classList.toggle("ar", lang === "ar");
+            jeddah.forEach(function (item) { links.append(appLink(item)); });
+          }
+        }
+
+        function openSheet(next) {
+          city = next;
+          renderSheet();
+          modal.classList.add("open");
+          document.body.style.overflow = "hidden";
+          closeBtn.focus();
+        }
+
+        function closeSheet() {
+          modal.classList.remove("open");
+          document.body.style.overflow = "";
+        }
+
+        document.querySelectorAll(".lang-btn").forEach(function (button) {
+          button.addEventListener("click", function () { applyLang(button.getAttribute("data-lang")); });
+        });
+        document.querySelectorAll("[data-city]").forEach(function (button) {
+          button.addEventListener("click", function () { openSheet(button.getAttribute("data-city")); });
+        });
+        closeBtn.addEventListener("click", closeSheet);
+        modal.addEventListener("click", function (event) {
+          if (event.target === modal) closeSheet();
+        });
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && modal.classList.contains("open")) closeSheet();
+        });
+        applyLang(lang);
+      })();
+    </script>
   </body>
 </html>
